@@ -11,3 +11,7 @@
 ## Untested
 * Nexus Mod Manager
 * Vortex
+* SkyProc Patcher
+* FNIS
+* Creation Kit
+* Bodyslide
