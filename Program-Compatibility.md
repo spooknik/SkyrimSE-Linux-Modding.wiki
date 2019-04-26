@@ -6,7 +6,8 @@
 
 ## Not Working or Broken
 * Mod Organizer 2 - is broken under Wine currently. See [details](https://github.com/ModOrganizer2/modorganizer/issues/372) here. Workaround [here](https://appdb.winehq.org/objectManager.php?sClass=version&iId=36189) under 'How to / Notes'
-* DynDOLOD works and loads as it should, however texconv.exe failes to convert the textures during processing.
+* DynDOLOD works and loads as it should, however texconv.exe failes to convert the textures during processing. Sheson is aware of this problem and It can be fixed in a future version. 
 
 ## Untested
-* Lots of stuff
+* Nexus Mod Manager
+* Vortex
