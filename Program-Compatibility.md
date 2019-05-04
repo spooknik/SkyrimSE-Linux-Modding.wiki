@@ -1,5 +1,5 @@
 ## Known Working
-* **SKSE64** - Will custom Proton version included with this guide.
+* **SKSE64** - With custom Proton version included with this guide.
 * **SSEEdit** - Sometimes the 'I Know What I'm Doing' pop up doesn't count down. To avoid this, run the program with `-IKnowWhatImDoing` argument. 
 * **Wyre Bash** - Manually dragging to sort mods crashes the program. You can use `ctrl `+ `up`or `down`arrows instead.
 * **Nifskope**
